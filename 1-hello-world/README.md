@@ -22,7 +22,7 @@ Project is called as module in Golang. To create module in Go, we can use ``go m
     go build
    ```
    ``go build`` will find a main function in your entire module then runs it automatically.
-   The main function should has one main function. If you have multiple main function, Golang will thrown an error that tells you have multiple main function. It happens because Golang only allows you to have a single main function in a module.
+   The main package should has one main function. If you have multiple main function, Golang will thrown an error that tells you have multiple main function. It happens because Golang doesn't allow you to have multiple function with the same name in the same module.
 
 2. Run single Golang code
 
